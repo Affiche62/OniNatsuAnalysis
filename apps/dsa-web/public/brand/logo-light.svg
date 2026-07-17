@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120" width="640" height="120">
+  <defs>
+    <linearGradient id="candleBodyL" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#22d3a0"/>
+      <stop offset="100%" stop-color="#0ea87a"/>
+    </linearGradient>
+    <linearGradient id="textGradL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="aiAccentL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mini icon -->
+  <rect x="8" y="28" width="64" height="64" rx="14" fill="#f1f5f9"/>
+  <line x1="24" y1="38" x2="40" y2="62" stroke="#0ea87a" stroke-width="3" stroke-linecap="round"/>
+  <line x1="56" y1="38" x2="40" y2="62" stroke="#0ea87a" stroke-width="3" stroke-linecap="round"/>
+  <rect x="30" y="50" width="20" height="22" rx="3" fill="url(#candleBodyL)"/>
+  <line x1="40" y1="72" x2="40" y2="82" stroke="#0ea87a" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="31" cy="59" r="2" fill="#0f172a"/>
+  <circle cx="49" cy="59" r="2" fill="#0f172a"/>
+  <circle cx="33" cy="57" r="0.8" fill="#0284c7" opacity="0.6"/>
+  <circle cx="51" cy="57" r="0.8" fill="#0284c7" opacity="0.6"/>
+  <path d="M35,64 Q40,68 45,64" fill="none" stroke="#0f172a" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- 鬼夏纳财 text -->
+  <text x="84" y="78" font-family="sans-serif" font-size="36" font-weight="bold" fill="url(#textGradL)" letter-spacing="2">鬼夏纳财</text>
+
+  <!-- OniNatsuAnalysis subtitle -->
+  <text x="86" y="102" font-family="sans-serif" font-size="13" fill="#64748b" letter-spacing="3">OniNatsuAnalysis</text>
+
+  <!-- Decorative trend line -->
+  <polyline points="300,100 360,95 420,88 500,80" fill="none" stroke="url(#aiAccentL)" stroke-width="1" opacity="0.3"/>
+  <circle cx="360" cy="95" r="2" fill="#0284c7" opacity="0.15"/>
+  <circle cx="420" cy="88" r="1.5" fill="#0284c7" opacity="0.1"/>
+</svg>
